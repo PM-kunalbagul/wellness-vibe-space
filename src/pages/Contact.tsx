@@ -4,7 +4,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Label } from "@/components/ui/label";
-import { Mail, Phone, MapPin, Instagram } from "lucide-react";
+import { Mail, Phone, MapPin, Instagram, CreditCard } from "lucide-react";
 
 const Contact = () => {
   const handleSubmit = (e: React.FormEvent) => {
@@ -43,6 +43,22 @@ const Contact = () => {
                     <a href="#" className="hover:text-sage transition-colors">@bendbreathyoga</a>
                   </div>
                 </div>
+              </CardContent>
+            </Card>
+            
+            <Card className="border-sage/20">
+              <CardContent className="p-6">
+                <h2 className="text-2xl font-semibold text-earth mb-6">Payment Options</h2>
+                <p className="text-earth/80 mb-4">
+                  Book and pay for your yoga sessions securely online.
+                </p>
+                <Button 
+                  className="w-full bg-sage hover:bg-sage/90"
+                  onClick={() => window.open('https://pay.example.com/nirali-hania-yoga', '_blank')}
+                >
+                  <CreditCard className="mr-2 h-5 w-5" />
+                  Make a Payment
+                </Button>
               </CardContent>
             </Card>
           </div>
